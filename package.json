@@ -1,0 +1,14 @@
+{
+  "name": "seventy-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Juego multijugador basado en el juego del 70% del promedio",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server"
+  }
+}
